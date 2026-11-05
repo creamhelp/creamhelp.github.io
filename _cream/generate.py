@@ -14,7 +14,7 @@ BASE = "https://creamhelp.github.io/"
 APP_STORE_LEANVID = "https://apps.apple.com/app/id6796710561"
 APP_STORE_GRAMCAMERA = "https://apps.apple.com/app/id6804235227"
 APP_STORE_ENHANCEVID = "https://apps.apple.com/app/id6816116747"
-APP_STORE_QUICKLY = None  # 출시 전 — None 이면 링크 대신 "App Store 출시 예정"(quickly 문구 파일의 soon)을 보인다
+APP_STORE_QUICKLY = "https://apps.apple.com/app/id6816126192"
 STORE_LABEL = {
     "": "Download on the App Store", "ko": "App Store에서 다운로드하기", "ja": "App Storeからダウンロード",
     "zh-Hans": "在 App Store 下载", "zh-Hant": "在 App Store 下載", "es-ES": "Descárgalo en el App Store",
