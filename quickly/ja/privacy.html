@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quickly — プライバシーポリシー</title>
-<meta name="description" content="Quicklyは個人情報を収集しません。テンプレートや文章は、デバイスとご本人のiCloudにだけ保存され、開発者は見ることができません。キーボードはインターネットに接続しません。ご自身でほかの会社のAIを選んだ場合にだけ、書いたリクエストがその会社に送られます。">
+<meta name="description" content="Quicklyアプリは、使われ方とエラー（クラッシュ）を知るためにGoogle Firebaseを使いますが、テンプレート、文章、キーボードで入力した内容は送信しません。テンプレートや文章は、デバイスとご本人のiCloudにだけ保存され、開発者は見ることができません。キーボードはインターネットに接続しません。ご自身でほかの会社のAIを選んだ場合にだけ、書いたリクエストがその会社に送られます。">
 <link rel="icon" href="../assets/icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -17,12 +17,15 @@
   <div class="langs"><a href="../privacy.html">English</a> <a href="../ko/privacy.html">한국어</a> <span class="cur">日本語</span> <a href="../zh-Hans/privacy.html">简体中文</a> <a href="../zh-Hant/privacy.html">繁體中文</a> <a href="../es-ES/privacy.html">Español</a> <a href="../de-DE/privacy.html">Deutsch</a> <a href="../fr-FR/privacy.html">Français</a> <a href="../it/privacy.html">Italiano</a> <a href="../pt-BR/privacy.html">Português</a> <a href="../ru/privacy.html">Русский</a></div>
 
   <h1>プライバシーポリシー</h1>
-  <p class="lede">施行日：2026年10月16日</p>
+  <p class="lede">施行日：2026年11月13日</p>
 
-  <div class="card"><p><b>概要：</b> Quicklyは個人情報を収集しません。テンプレートや文章は、デバイスとご本人のiCloudにだけ保存され、開発者は見ることができません。キーボードはインターネットに接続しません。ご自身でほかの会社のAIを選んだ場合にだけ、書いたリクエストがその会社に送られます。</p></div>
+  <div class="card"><p><b>概要：</b> Quicklyアプリは、使われ方とエラー（クラッシュ）を知るためにGoogle Firebaseを使いますが、テンプレート、文章、キーボードで入力した内容は送信しません。テンプレートや文章は、デバイスとご本人のiCloudにだけ保存され、開発者は見ることができません。キーボードはインターネットに接続しません。ご自身でほかの会社のAIを選んだ場合にだけ、書いたリクエストがその会社に送られます。</p></div>
 
-  <h2>収集しない個人情報</h2>
-  <p>Quicklyは個人情報を収集しません。会員登録、ログイン、分析ツール、広告、広告識別子を使用せず、作成した文章や入力した内容が開発者に送られることもありません。</p>
+  <h2>分析とクラッシュレポート</h2>
+  <p>Quicklyアプリは、アプリの使われ方を理解し、エラー（クラッシュ）を診断してアプリを直すために、Google Firebase（Analytics、Crashlytics）を利用します。これには、アプリを開いた回数、表示した画面、利用時間などのアプリイベントと、デバイスの機種、OSのバージョンなどのデバイス情報、そしてFirebaseがアプリのインストールごとに割り当てる番号が含まれます。おおよその位置（国、地域）は、GoogleがIPアドレスから推定します。クラッシュレポートには、エラーが起きた場所とデバイスに関する診断情報が含まれます。これらの情報はご本人の名前やアカウントと結び付けられることはなく、広告やトラッキングには使いません。</p>
+
+  <h2>送信しない情報</h2>
+  <p>Quicklyは会員登録、ログイン、広告、広告識別子を使用しません。テンプレート、完成した文、タグ、キーボードで入力した内容、AIに書いたリクエストは、上記の分析とクラッシュレポートに含まれず、開発者に送られることもありません。QuicklyキーボードにはFirebaseは入っていません。</p>
 
   <h2>保存される情報と保存場所</h2>
   <p>作成したテンプレート、完成した文、タグはデバイスに保存されます。デバイスでiCloudにサインインしている場合、同じ情報がご本人のiCloudのプライベートな保存領域にも保存され、同じApple Accountを使うほかのデバイスと同期されます。この保存領域はAppleがご本人のアカウントとして管理しており、開発者はその内容を見ることができません。</p>
@@ -49,10 +52,10 @@
   <p>APIキーは、設定からいつでも削除できます。</p>
 
   <h2>第三者</h2>
-  <p>iCloud同期はAppleが提供しており、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>に従います。OpenAI（ChatGPT）、Anthropic（Claude）、Google（Gemini）は、ご自身のAPIキーで選んだ場合にだけリクエストを受け取り、各社のプライバシーポリシー（<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>、<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>、<a href="https://policies.google.com/privacy">Google</a>）に従います。これ以外に、Quicklyが第三者に情報を送ることはありません。</p>
+  <p>iCloud同期はAppleが提供しており、<a href="https://www.apple.com/legal/privacy/">Appleのプライバシーポリシー</a>に従います。アプリの利用状況の分析とクラッシュレポートはGoogle Firebaseが処理し、<a href="https://policies.google.com/privacy">Googleのプライバシーポリシー</a>に従います。OpenAI（ChatGPT）、Anthropic（Claude）、Google（Gemini）は、ご自身のAPIキーで選んだ場合にだけリクエストを受け取り、各社のプライバシーポリシー（<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>、<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>、<a href="https://policies.google.com/privacy">Google</a>）に従います。これ以外に、Quicklyが第三者に情報を送ることはありません。</p>
 
   <h2>子どものプライバシー</h2>
-  <p>Quicklyは、子どもを含め、誰の個人情報も収集しません。</p>
+  <p>Quicklyは、子どもの個人情報を意図的に収集することはありません。分析とクラッシュレポートには、名前や連絡先のように個人を特定できる情報は含まれません。</p>
 
   <h2>ポリシーの変更</h2>
   <p>情報の取り扱いが変わる場合は、新しいバージョンの公開前に本ポリシーとApp Storeのプライバシーラベルを更新し、上記の施行日を改めます。</p>
