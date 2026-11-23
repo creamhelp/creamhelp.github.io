@@ -15,6 +15,7 @@ APP_STORE_LEANVID = "https://apps.apple.com/app/id6796710561"
 APP_STORE_GRAMCAMERA = "https://apps.apple.com/app/id6804235227"
 APP_STORE_ENHANCEVID = "https://apps.apple.com/app/id6816116747"
 APP_STORE_QUICKLY = "https://apps.apple.com/app/id6816126192"
+APP_STORE_SWINGCATCH = None  # 출시 전: 카드에 누를 수 없는 "출시 예정" 표시. 출시하면 주소를 넣고 다시 돌린다
 STORE_LABEL = {
     "": "Download on the App Store", "ko": "App Store에서 다운로드하기", "ja": "App Storeからダウンロード",
     "zh-Hans": "在 App Store 下载", "zh-Hant": "在 App Store 下載", "es-ES": "Descárgalo en el App Store",
@@ -174,9 +175,9 @@ PAGE = """<!DOCTYPE html>
 <style>
   /* Cream 첫 화면 — 공용 style.css(LeanVid 초록) 위에 중립 크림색을 덮고, 앱마다 제 색을 쓴다(2026-09-27) */
   :root{{ --bg:#F8F6F1; --surface:#FFFFFF; --ink:#1B1A17; --ink-2:#4B4842; --ink-3:#7A766E; --accent:#8A5A2B; --accent-2:#C08A4E; --border:#E7E2D8;
-    --lv:#0A5C3E; --lv-2:#2E9C77; --gc:#1E8E4E; --gc-2:#34C759; --ev:#5B45D6; --ev-2:#8A6CF0; --qk:#2F6BFF; --qk-2:#5B8CFF; }}
+    --lv:#0A5C3E; --lv-2:#2E9C77; --gc:#1E8E4E; --gc-2:#34C759; --ev:#5B45D6; --ev-2:#8A6CF0; --qk:#2F6BFF; --qk-2:#5B8CFF; --sc:#1A7F45; --sc-2:#34C06E; }}
   @media (prefers-color-scheme: dark){{ :root{{ --bg:#121110; --surface:#1C1B19; --ink:#F1EEE8; --ink-2:#BDB7AC; --ink-3:#8E887D; --accent:#E0B27A; --accent-2:#C08A4E; --border:#2C2A27;
-    --lv:#3FBE8C; --lv-2:#2E9C77; --gc:#4CD97B; --gc-2:#2FB45C; --ev:#9B87FF; --ev-2:#7A62F0; --qk:#6F9BFF; --qk-2:#3F74F0; }} }}
+    --lv:#3FBE8C; --lv-2:#2E9C77; --gc:#4CD97B; --gc-2:#2FB45C; --ev:#9B87FF; --ev-2:#7A62F0; --qk:#6F9BFF; --qk-2:#3F74F0; --sc:#34C06E; --sc-2:#2FA35F; }} }}
   .wrap.wide{{max-width:1040px}}
   .hero{{text-align:center;margin:12px 0 64px}}
   .hero h1{{font-size:46px;line-height:1.16;letter-spacing:-.02em;margin:0 0 16px}}
@@ -220,6 +221,11 @@ PAGE = """<!DOCTYPE html>
   .chips{{display:flex;gap:8px;flex-wrap:wrap}}
   .chips span{{font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;background:color-mix(in srgb,var(--ev) 14%,transparent);color:var(--ev)}}
   .quick .chips span{{background:color-mix(in srgb,var(--qk) 14%,transparent);color:var(--qk)}}
+  /* SwingCatch: 아이콘 파일이 없는 동안 글자 배지, 카드 그림은 swingcatch/_build/build.py 의 scene_catch */
+  .app.swing .tag,.app.swing .links a{{color:var(--sc)}} .swing .chips span{{background:color-mix(in srgb,var(--sc) 14%,transparent);color:var(--sc)}}
+  .app .title .lt{{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:11px;background:linear-gradient(150deg,#1A7F45,#34C06E);color:#fff;font-size:20px;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.18)}}
+  :lang(ko) .swing p{{word-break:keep-all}}
+  .swing .vis svg{{display:block;width:100%;height:auto;border-radius:14px}}
   .tpl{{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px}}
   .tpl b{{display:block;font-size:13px;color:var(--ink-3);margin-bottom:6px}}
   .app .tpl p{{margin:0;color:var(--ink);line-height:2}}
@@ -240,7 +246,7 @@ PAGE = """<!DOCTYPE html>
 <div class="wrap wide">
   <header class="site">
     <div class="mark">C</div><div class="name">Cream</div>
-    <nav><a href="{lv}index.html">LeanVid</a><a href="{gc}index.html">GramCamera</a><a href="{ev}index.html">EnhanceVid</a><a href="{qk}index.html">Quickly</a><a href="mailto:creamhelp@gmail.com">{contact}</a></nav>
+    <nav><a href="{lv}index.html">LeanVid</a><a href="{gc}index.html">GramCamera</a><a href="{ev}index.html">EnhanceVid</a><a href="{qk}index.html">Quickly</a><a href="{sc}index.html">SwingCatch</a><a href="mailto:creamhelp@gmail.com">{contact}</a></nav>
   </header>
   <div class="langs">{langs}</div>
 
@@ -311,6 +317,19 @@ PAGE = """<!DOCTYPE html>
     </div>
   </section>
 
+  <section class="app swing" id="swingcatch">
+    <div>
+      <a class="title" href="{sc}index.html">{sc_icon_sm}<h2>SwingCatch</h2><span class="go">›</span></a>
+      <p class="tag">{sc_tag}</p>
+      <p>{sc_desc}</p>
+      <p class="links">{sc_store}<a href="{sc}index.html">{website}</a><a href="{sc}support.html">{support}</a><a href="{sc}privacy.html">{privacy}</a></p>
+    </div>
+    <div class="vis">
+      {sc_vis}
+      <div class="chips">{sc_chips}</div>
+    </div>
+  </section>
+
   <section class="promise">
     <div><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><b>{p1b}</b><p>{p1p}</p></div>
     <div><svg viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 20h16"/><path d="M3 3l18 18"/></svg><b>{p2b}</b><p>{p2p}</p></div>
@@ -361,7 +380,19 @@ def extras(d):
                 else f'<span class="soon"><b>{e(qk["soon"])}</b></span>')
     parts = qk["demo"][1]  # 글 · 빈칸 · 글 · 빈칸 · 글
     qk_demo = "".join(e(p) if i % 2 == 0 else f'<span class="slot s{i // 2 + 1}">{e(p)}</span>' for i, p in enumerate(parts))
+    spec = importlib.util.spec_from_file_location("sc", os.path.join(ROOT, "swingcatch", "_build", "i18n", loc.replace("-", "_") + ".py"))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); sc = m.S
+    spec = importlib.util.spec_from_file_location("scb", os.path.join(ROOT, "swingcatch", "_build", "build.py"))
+    scb = importlib.util.module_from_spec(spec); spec.loader.exec_module(scb)  # 그림 함수만 쓴다(쪽을 만들지 않는다)
+    pfx = "" if d == "" else "../"
+    has_icon = os.path.exists(os.path.join(ROOT, "swingcatch", "assets", "icon.png"))
+    sc_store = (f'<a href="{APP_STORE_SWINGCATCH}"><b>{e(STORE_LABEL[d])}</b></a>' if APP_STORE_SWINGCATCH
+                else f'<span class="soon"><b>{e(sc["index"]["soon"])}</b></span>')
     return dict(
+        sc_tag=e(sc["home"]["tag"]), sc_desc=e(sc["home"]["desc"]), sc_store=sc_store,
+        sc_chips="".join(f"<span>{e(c)}</span>" for c in sc["home"]["chips"]),
+        sc_vis=scb.scene_catch(sc["index"]["step_alts"][1]),
+        sc_icon_sm=(f'<img src="{pfx}swingcatch/assets/icon.png" alt="">' if has_icon else '<span class="lt" aria-hidden="true">S</span>'),
         title=e(x["title"]), desc=e(x["desc"]), h1=x["h1"], lede=e(x["lede"]),
         lv_big=e(x["lv_big"]), lv_note=e(x["lv_note"]), original=e(ev["tags"][0]), ev_before=e(ev["tags"][0]), ev_after=e(ev["tags"][1]),
         gc_rows="\n".join(rows), gc_note=e(gc["stats"]["footer"]),
@@ -394,10 +425,11 @@ def main():
         lv = f"{pfx}leanvid/" if d == "" else f"{pfx}leanvid/{d}/"
         ev = f"{pfx}enhancevid/" if d == "" else f"{pfx}enhancevid/{d}/"
         qk = f"{pfx}quickly/" if d == "" else f"{pfx}quickly/{d}/"
+        sc = f"{pfx}swingcatch/" if d == "" else f"{pfx}swingcatch/{d}/"
         t = {**t, **extras(d)}
         html = PAGE.format(
             lang=lang, canonical=page_url(d), alternates=alternates, pfx=pfx,
-            langs=" ".join(langs), lv=lv, ev=ev, qk=qk, app_store_ev=APP_STORE_ENHANCEVID, gc=f"{pfx}gramcamera/{gc_dir}/",
+            langs=" ".join(langs), lv=lv, ev=ev, qk=qk, sc=sc, app_store_ev=APP_STORE_ENHANCEVID, gc=f"{pfx}gramcamera/{gc_dir}/",
             app_store_lv=APP_STORE_LEANVID, app_store_gc=APP_STORE_GRAMCAMERA, store=STORE_LABEL[d], **t,
         )
         outdir = ROOT if d == "" else os.path.join(ROOT, d)
