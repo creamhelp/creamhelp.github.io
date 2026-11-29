@@ -15,7 +15,7 @@ APP_STORE_LEANVID = "https://apps.apple.com/app/id6796710561"
 APP_STORE_GRAMCAMERA = "https://apps.apple.com/app/id6804235227"
 APP_STORE_ENHANCEVID = "https://apps.apple.com/app/id6816116747"
 APP_STORE_QUICKLY = "https://apps.apple.com/app/id6816126192"
-APP_STORE_SWINGCATCH = None  # 출시 전: 카드에 누를 수 없는 "출시 예정" 표시. 출시하면 주소를 넣고 다시 돌린다
+APP_STORE_SWINGCATCH = "https://apps.apple.com/app/id6838291449"
 STORE_LABEL = {
     "": "Download on the App Store", "ko": "App Store에서 다운로드하기", "ja": "App Storeからダウンロード",
     "zh-Hans": "在 App Store 下载", "zh-Hant": "在 App Store 下載", "es-ES": "Descárgalo en el App Store",
