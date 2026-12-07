@@ -24,7 +24,7 @@ S = {
   "k4": "Und mehr", "h2_4": "Alles drin, was du brauchst.",
   "feats": [("Rauschminderung", "Körnige Aufnahmen bei wenig Licht werden sauber. Auf unterstützten Geräten."),
             ("Rauf oder runter", "4K 60 fps auf 30 fps, 4K auf Full HD – auch Herunterrechnen geht."),
-            ("Selbst vergleichen", "Nebeneinander abspielen, Datentabelle und Qualitätswerte (PSNR, SSIM, optional VMAF)."),
+            ("Selbst vergleichen", "Nebeneinander abspielen, Datentabelle und die Wirkung: wie viel Rauschen entfernt wurde und wie viel schärfer die Kanten sind."),
             ("HDR bleibt HDR", "HDR- und Dolby-Vision-Videos vom iPhone bleiben im Ergebnis HDR."),
             ("Viele Formate", "Videos aus Fotos und der Dateien-App, auch MKV, WebM und AVI."),
             ("Original bleibt", "Das Ergebnis wird als neues Video gesichert. Das Original wird nie geändert oder gelöscht.")],

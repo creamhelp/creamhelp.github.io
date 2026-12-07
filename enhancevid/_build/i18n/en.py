@@ -24,7 +24,7 @@ S = {
   "k4": "And more", "h2_4": "Everything you need, built in.",
   "feats": [("Noise reduction", "Clean up grainy low-light video. Available on supported devices."),
             ("Up or down", "4K 60fps to 30fps, 4K to Full HD — going down is an option too."),
-            ("See the difference", "Side-by-side playback, a spec table and quality scores (PSNR, SSIM, optional VMAF)."),
+            ("See the difference", "Side-by-side playback, a spec table, and the effect: how much noise was removed and how much sharper the edges got."),
             ("HDR stays HDR", "HDR and Dolby Vision video shot on iPhone stays HDR in the result."),
             ("Many file types", "Videos from Photos and the Files app, including MKV, WebM and AVI."),
             ("Original untouched", "The result is saved as a new video. The original is never changed or deleted.")],

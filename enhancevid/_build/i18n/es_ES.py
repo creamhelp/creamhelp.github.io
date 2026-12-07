@@ -24,7 +24,7 @@ S = {
   "k4": "Y además", "h2_4": "Todo lo que necesitas, incluido.",
   "feats": [("Reducción de ruido", "Limpia los vídeos con grano grabados con poca luz. En dispositivos compatibles."),
             ("Subir o bajar", "4K 60 fps a 30 fps, 4K a Full HD: también puedes bajar."),
-            ("Compruébalo", "Reproducción lado a lado, tabla de datos y puntuación de calidad (PSNR, SSIM y VMAF opcional)."),
+            ("Compruébalo", "Reproducción lado a lado, tabla de datos y el efecto: cuánto ruido se ha quitado y cuánto más nítidos son los bordes."),
             ("El HDR se mantiene", "Los vídeos HDR y Dolby Vision grabados con el iPhone siguen siendo HDR."),
             ("Muchos formatos", "Vídeos de Fotos y de la app Archivos, incluidos MKV, WebM y AVI."),
             ("Original intacto", "El resultado se guarda como vídeo nuevo. El original nunca se modifica ni se borra.")],

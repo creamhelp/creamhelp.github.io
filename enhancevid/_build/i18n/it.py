@@ -24,7 +24,7 @@ S = {
   "k4": "E inoltre", "h2_4": "Tutto quello che serve, già dentro.",
   "feats": [("Riduzione rumore", "Pulisci i video sgranati girati con poca luce. Sui dispositivi compatibili."),
             ("Su o giù", "Da 4K 60 fps a 30 fps, da 4K a Full HD: puoi anche ridurre."),
-            ("Vedi la differenza", "Riproduzione affiancata, tabella dei dati e punteggi di qualità (PSNR, SSIM, VMAF opzionale)."),
+            ("Vedi la differenza", "Riproduzione affiancata, tabella dei dati e l’effetto: quanto rumore è stato tolto e quanto sono più nitidi i contorni."),
             ("L’HDR resta HDR", "I video HDR e Dolby Vision girati con iPhone restano in HDR."),
             ("Molti formati", "Video da Foto e dall’app File, inclusi MKV, WebM e AVI."),
             ("Originale intatto", "Il risultato è salvato come nuovo video. L’originale non viene mai modificato né eliminato.")],

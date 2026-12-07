@@ -24,7 +24,7 @@ S = {
   "k4": "Et aussi", "h2_4": "Tout ce qu’il faut, intégré.",
   "feats": [("Réduction du bruit", "Nettoyez les vidéos granuleuses tournées en basse lumière. Sur les appareils compatibles."),
             ("Monter ou descendre", "4K 60 fps vers 30 fps, 4K vers Full HD : réduire est aussi possible."),
-            ("Voyez la différence", "Lecture côte à côte, tableau des données et scores de qualité (PSNR, SSIM, VMAF en option)."),
+            ("Voyez la différence", "Lecture côte à côte, tableau des données et l’effet : combien de bruit a été retiré et combien les contours sont plus nets."),
             ("Le HDR reste HDR", "Les vidéos HDR et Dolby Vision filmées avec l’iPhone restent en HDR."),
             ("Nombreux formats", "Vidéos de Photos et de l’app Fichiers, y compris MKV, WebM et AVI."),
             ("L’original intact", "Le résultat est enregistré comme nouvelle vidéo. L’original n’est jamais modifié ni supprimé.")],
